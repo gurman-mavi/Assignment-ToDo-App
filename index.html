@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="left-pane">
+      <h2>Tasks</h2>
+      <ul id="task-list">
+        <li class="no-tasks">No tasks yet</li>
+      </ul>
+    </div>
+
+    <div class="right-pane">
+      <h2>Add New Task</h2>
+      <form id="task-form">
+        <input type="text" id="task-input" placeholder="Enter task here" autocomplete="off" />
+        <button type="submit" id="add-task-btn">Add Task</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
